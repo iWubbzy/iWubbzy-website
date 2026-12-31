@@ -1,6 +1,6 @@
 # iWubbzy.com
  
-Community chat: https://discord.gg/hKXwdhUQzr
+Community chat: https://discord.gg/wubbzy
 
 ## Credits and disclaimer
 
